@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:keepScreenOn="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Container Superior: Fundo Vermelho + Título -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="0"
+            android:minHeight="140dp"
+            android:maxHeight="140dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/page_setup_title_bg"
+                android:scaleType="centerCrop" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:paddingTop="40dp"
+                android:paddingBottom="8dp"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/titleImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:src="@drawable/tapa_certo_title"
+                    android:scaleType="fitCenter"
+                    android:adjustViewBounds="false" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+        <!-- Separador -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:background="@drawable/separator_line" />
+
+        <!-- Container Inferior: Imagem de Fundo + Componentes com Glass -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/page_setup_bg"
+            android:padding="16dp"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/timeLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tempo_apresentacao"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_navy_blue"
+                    android:textStyle="bold"
+                    android:paddingBottom="4dp"
+                    android:paddingTop="16dp"
+                    android:background="@drawable/glass_background"
+                    android:padding="12dp" />
+
+                <Spinner
+                    android:id="@+id/timePicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/glass_background"
+                    android:padding="12dp"
+                    android:layout_marginTop="4dp"
+                    android:minHeight="48dp" />
+
+                <TextView
+                    android:id="@+id/gameModeLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/modo_jogo"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_navy_blue"
+                    android:textStyle="bold"
+                    android:paddingTop="32dp"
+                    android:paddingBottom="4dp"
+                    android:background="@drawable/glass_background"
+                    android:padding="12dp"
+                    android:layout_marginTop="32dp" />
+
+                <Spinner
+                    android:id="@+id/gameModeSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/glass_background"
+                    android:padding="12dp"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:id="@+id/cardsLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/quantidade_cartas"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_navy_blue"
+                    android:textStyle="bold"
+                    android:paddingTop="32dp"
+                    android:paddingBottom="4dp"
+                    android:background="@drawable/glass_background"
+                    android:padding="12dp"
+                    android:visibility="gone" />
+
+                <Spinner
+                    android:id="@+id/cardsPicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    android:background="@drawable/glass_background"
+                    android:padding="12dp"
+                    android:layout_marginTop="4dp"
+                    android:minHeight="48dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingTop="16dp"
+                    android:paddingBottom="8dp"
+                    android:background="@drawable/glass_background"
+                    android:padding="12dp"
+                    android:layout_marginTop="32dp">
+
+                    <Switch
+                        android:id="@+id/blinkModeSwitch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/modo_piscante"
+                        android:textSize="18sp"
+                        android:textColor="@color/text_navy_blue"
+                        android:textStyle="bold"
+                        android:gravity="center_vertical"
+                        android:paddingStart="8dp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/blinkTimeLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tempo_piscante"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_navy_blue"
+                    android:textStyle="bold"
+                    android:paddingTop="32dp"
+                    android:paddingBottom="4dp"
+                    android:background="@drawable/glass_background"
+                    android:padding="12dp"
+                    android:visibility="gone" />
+
+                <Spinner
+                    android:id="@+id/blinkTimePicker"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    android:background="@drawable/glass_background"
+                    android:padding="12dp"
+                    android:layout_marginTop="4dp"
+                    android:minHeight="48dp" />
+
+                <Button
+                    android:id="@+id/configPlayersButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/configurar_jogadores"
+                    android:layout_marginTop="32dp"
+                    android:backgroundTint="@color/game_blue"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:padding="16dp" />
+
+                <Button
+                    android:id="@+id/viewScoreButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ver_pontuacao"
+                    android:layout_marginTop="16dp"
+                    android:backgroundTint="@color/game_blue"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:padding="16dp" />
+
+                <Button
+                    android:id="@+id/startButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/iniciar"
+                    android:layout_marginTop="16dp"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/game_red"
+                    android:textColor="@color/white"
+                    android:padding="20dp" />
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/musicToggleButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|start"
+        android:layout_margin="16dp"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_media_play"
+        android:contentDescription="Toggle música" />
+</FrameLayout>

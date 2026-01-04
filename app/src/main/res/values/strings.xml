@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tapa Certo</string>
+    <string name="tempo_apresentacao">Tempo de Apresentação (segundos)</string>
+    <string name="modo_jogo">Modo de Jogo</string>
+    <string name="modo_unitario">Unitário</string>
+    <string name="modo_multiplo">Múltiplo</string>
+    <string name="quantidade_cartas">Quantidade de Cartas</string>
+    <string name="modo_piscante">Modo Piscante</string>
+    <string name="tempo_piscante">Tempo do Modo Piscante (segundos)</string>
+    <string name="configurar_jogadores">Configurar Jogadores</string>
+    <string name="iniciar">Iniciar</string>
+    <string name="ok">OK</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="sair">Sair</string>
+    <string name="confirmar_saida">Deseja realmente sair da partida?</string>
+    <string name="ver_pontuacao">Ver Pontuação</string>
+    <string name="quantidade_jogadores">Quantidade de Jogadores</string>
+    <string name="jogador">Jogador</string>
+    <string name="nome_jogador">Nome do Jogador</string>
+    <string name="remover_todos">Remover Todos</string>
+    <string name="zerar_pontuacao">Zerar Pontuação</string>
+    <string name="contagem_fichas">Contagem de Fichas</string>
+    <string name="pontuacao">Pontuação</string>
+    <string name="jogador_vencedor">Jogador Vencedor</string>
+    <string name="pontos">Pontos</string>
+    <string name="sem_jogadores">Sem jogadores configurados</string>
+    <string name="finalizar_partida">Finalizar Partida</string>
+</resources>
+

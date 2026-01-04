@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="game_modes">
+        <item>@string/modo_unitario</item>
+        <item>@string/modo_multiplo</item>
+    </string-array>
+</resources>
+
